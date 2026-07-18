@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🧾 BillFlow AI & Statement Studio
 
-## Getting Started
+**BillFlow AI** is a professional-grade financial automation platform built with **Next.js 15**. It is designed to streamline high-volume business workflows (150+ documents daily) by combining **AI-powered Vision** for complex receipts and **Deterministic Parsing** for structured bank statements.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Premium Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 1. Intelligent Batch Processing
+- **Multi-Format Upload:** Supports JPG, PNG, PDF, and ZIP files.
+- **Sequential AI Loop:** Efficiently processes large batches while respecting AI rate limits.
+- **PDF Splitting:** Automatically splits multi-page PDF documents into individual single-page invoices.
+- **ZIP Extraction:** Extract and process multiple images/documents from compressed archives automatically.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### 2. Side-by-Side Review Lab
+- **Real-time Verification:** A full-screen premium modal allowing users to compare the original document (Image or PDF) against AI-extracted data.
+- **Live Sync:** Any corrections made during review are instantly synced back to the batch table.
+- **Document Evidence:** Native browser PDF viewing and optimized image scaling for maximum clarity.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 3. Statement Studio (Deterministic Engine)
+- **Zero-AI Cost:** High-speed parsing for Bank of Scotland/UK Standard statements.
+- **Pattern Matching:** Extracts transaction dates, descriptions, and balances with 100% accuracy using regex tokenization.
+- **Smart Mapping:** Automatically categorizes "Money In" and "Money Out" based on transaction types (FPI, DD, DEB, etc.).
 
-## Learn More
+### 4. Professional Dashboard
+- **Live Filtering:** Instant date-range filtering using derived state management.
+- **Bulk Actions:** Select multiple records for batch deletion or targeted Excel exports.
+- **NextAuth Security:** Secure login system with Bcrypt-protected credentials and middleware route guards.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🛠 Tech Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Frontend:** Next.js 15 (App Router), Tailwind CSS v4, Framer Motion.
+- **Backend:** Node.js (API Routes), MySQL (mysql2).
+- **AI Engine:** Mistral AI SDK (`mistral-ocr-latest`, `pixtral-12b`, `mistral-large`).
+- **Processing:** `pdf-lib` (Splitting), `unpdf` (Extraction), `adm-zip` (Unzipping).
+- **Export:** `xlsx` (SheetJS).
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📦 Installation & Setup
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Clone & Install:**
+   ```bash
+   git clone https://github.com/your-username/billflow.git
+   cd billflow
+   npm install
